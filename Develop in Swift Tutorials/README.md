@@ -1,6 +1,6 @@
 # Develop in Swift Tutorials
 
-A comprehensive collection of 13 SwiftUI projects created following Apple's "Develop in Swift Tutorials" series. These projects demonstrate fundamental to intermediate iOS development concepts through hands-on learning experiences.
+A comprehensive collection of 14 SwiftUI projects created following Apple's "Develop in Swift Tutorials" series. These projects demonstrate fundamental to intermediate iOS development concepts through hands-on learning experiences.
 
 ## 📱 Projects Overview
 
@@ -14,32 +14,34 @@ A comprehensive collection of 13 SwiftUI projects created following Apple's "Dev
 | 6 | [DiceRoller](./DiceRoller/) | Interactive dice rolling game | SwiftUI, animations, custom views |
 | 7 | [FriendsFavoriteMovies](./FriendsFavoriteMovies/) | Movie recommendation system | SwiftUI, SwiftData, complex relationships |
 | 8 | [GroceryList](./GroceryList/) | Shopping list with persistence | SwiftUI, SwiftData, list management |
-| 9 | [MyselfInSixWords](./MyselfInSixWords/) | Personal introduction app | SwiftUI, layout design, color theory |
-| 10 | [OnboardingFlow](./OnboardingFlow/) | App introduction experience | SwiftUI, TabView, gradients |
-| 11 | [Pick-a-Pal](./Pick-a-Pal/) | Random name picker | SwiftUI, SwiftData, random selection |
-| 12 | [ScoreKeeper](./ScoreKeeper/) | Game score tracker | SwiftUI, state management, Grid layout |
-| 13 | [WeatherForecast](./WeatherForecast/) | Weekly weather display | SwiftUI, ScrollView, conditional styling |
+| 9 | [GratefulMoments](./GratefulMoments/) | Gratitude journal with streaks and badges | SwiftUI, SwiftData, custom layouts |
+| 10 | [MyselfInSixWords](./MyselfInSixWords/) | Personal introduction app | SwiftUI, layout design, color theory |
+| 11 | [OnboardingFlow](./OnboardingFlow/) | App introduction experience | SwiftUI, TabView, gradients |
+| 12 | [Pick-a-Pal](./Pick-a-Pal/) | Random name picker | SwiftUI, SwiftData, random selection |
+| 13 | [ScoreKeeper](./ScoreKeeper/) | Game score tracker | SwiftUI, state management, Grid layout |
+| 14 | [WeatherForecast](./WeatherForecast/) | Weekly weather display | SwiftUI, ScrollView, conditional styling |
 
 ## 🎯 Learning Progression
 
-### Beginner Level (Projects 1-4)
+### Beginner Level
 - **AddressLabel**: Introduction to SwiftUI forms and computed properties
 - **ButtonCounter**: Basic state management and button interactions
 - **ChatPrototype**: Custom view components and layout design
 - **MyselfInSixWords**: Simple layouts and color usage
 
-### Intermediate Level (Projects 5-9)
+### Intermediate Level
 - **DiceRoller**: Custom components, animations, and user interactions
 - **OnboardingFlow**: Multi-page navigation and visual design
 - **WeatherForecast**: Data display and conditional styling
 - **Birthdays**: SwiftData integration and data persistence
 - **GroceryList**: List management and user input handling
 
-### Advanced Level (Projects 10-13)
+### Advanced Level
 - **Pick-a-Pal**: Data management and random selection algorithms
 - **ScoreKeeper**: Complex state management and game logic
 - **Alphabetizer**: Drag & drop interactions and educational game design
 - **FriendsFavoriteMovies**: Complex data relationships and tabbed navigation
+- **GratefulMoments**: Streak tracking, badge systems, and custom layouts with SwiftData
 
 ## 🛠️ Technologies Covered
 
@@ -53,7 +55,7 @@ A comprehensive collection of 13 SwiftUI projects created following Apple's "Dev
 
 ## 📚 Key Learning Outcomes
 
-Through these 13 projects, I've mastered:
+Through these 14 projects, I've mastered:
 
 - **SwiftUI Fundamentals**: Views, modifiers, and declarative syntax
 - **State Management**: Managing app state with @State and @Observable
@@ -81,7 +83,8 @@ Through these 13 projects, I've mastered:
 2. Progress through **AddressLabel** and **ChatPrototype**
 3. Explore **DiceRoller** and **WeatherForecast** for intermediate concepts
 4. Master **Birthdays** and **GroceryList** for data persistence
-5. Challenge yourself with **Alphabetizer** and **FriendsFavoriteMovies**
+5. Deepen your skills with **GratefulMoments**' streaks and badge systems
+6. Challenge yourself with **Alphabetizer** and **FriendsFavoriteMovies**
 
 ## 📸 Project Features
 

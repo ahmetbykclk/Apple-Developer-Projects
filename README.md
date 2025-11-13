@@ -4,9 +4,9 @@ A comprehensive collection of iOS development projects created following Apple's
 
 ## 📱 Project Overview
 
-This repository contains **14 projects** organized into two main categories:
+This repository contains **15 projects** organized into two main categories:
 
-### 🎓 Develop in Swift Tutorials (13 Projects)
+### 🎓 Develop in Swift Tutorials (14 Projects)
 Beginner to intermediate SwiftUI projects covering fundamental iOS development concepts:
 
 | Project | Description | Key Technologies |
@@ -19,6 +19,7 @@ Beginner to intermediate SwiftUI projects covering fundamental iOS development c
 | [DiceRoller](./Develop%20in%20Swift%20Tutorials/DiceRoller/) | Interactive dice rolling game | SwiftUI, animations, custom views |
 | [FriendsFavoriteMovies](./Develop%20in%20Swift%20Tutorials/FriendsFavoriteMovies/) | Movie recommendation system | SwiftUI, SwiftData, complex relationships |
 | [GroceryList](./Develop%20in%20Swift%20Tutorials/GroceryList/) | Shopping list with persistence | SwiftUI, SwiftData, list management |
+| [GratefulMoments](./Develop%20in%20Swift%20Tutorials/GratefulMoments/) | Gratitude journal with streaks and badges | SwiftUI, SwiftData, custom layouts |
 | [MyselfInSixWords](./Develop%20in%20Swift%20Tutorials/MyselfInSixWords/) | Personal introduction app | SwiftUI, layout design, color theory |
 | [OnboardingFlow](./Develop%20in%20Swift%20Tutorials/OnboardingFlow/) | App introduction experience | SwiftUI, TabView, gradients |
 | [Pick-a-Pal](./Develop%20in%20Swift%20Tutorials/Pick-a-Pal/) | Random name picker | SwiftUI, SwiftData, random selection |
