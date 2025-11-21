@@ -4,9 +4,9 @@ A comprehensive collection of iOS development projects created following Apple's
 
 ## 📱 Project Overview
 
-This repository contains **15 projects** organized into two main categories:
+This repository contains **17 projects** organized into two main categories:
 
-### 🎓 Develop in Swift Tutorials (14 Projects)
+### 🎓 Develop in Swift Tutorials (16 Projects)
 Beginner to intermediate SwiftUI projects covering fundamental iOS development concepts:
 
 | Project | Description | Key Technologies |
@@ -24,6 +24,8 @@ Beginner to intermediate SwiftUI projects covering fundamental iOS development c
 | [OnboardingFlow](./Develop%20in%20Swift%20Tutorials/OnboardingFlow/) | App introduction experience | SwiftUI, TabView, gradients |
 | [Pick-a-Pal](./Develop%20in%20Swift%20Tutorials/Pick-a-Pal/) | Random name picker | SwiftUI, SwiftData, random selection |
 | [ScoreKeeper](./Develop%20in%20Swift%20Tutorials/ScoreKeeper/) | Game score tracker | SwiftUI, state management, Grid layout |
+| [SignDecoder](./Develop%20in%20Swift%20Tutorials/SignDecoder/) | Vision-powered sign translation | SwiftUI, Vision, Translation framework |
+| [TrailAnalyzer](./Develop%20in%20Swift%20Tutorials/TrailAnalyzer/) | Core ML hiking risk predictor | SwiftUI, CoreML, data forms |
 | [WeatherForecast](./Develop%20in%20Swift%20Tutorials/WeatherForecast/) | Weekly weather display | SwiftUI, ScrollView, conditional styling |
 
 ### 🏔️ SwiftUI Tutorials (1 Project)
@@ -39,6 +41,9 @@ Advanced SwiftUI project demonstrating complex app architecture:
 - **SwiftData**: Data persistence and management
 - **MapKit**: Location services and mapping
 - **Core Location**: GPS and location services
+- **Vision**: On-device image text recognition
+- **Core ML**: Machine learning-powered risk predictions
+- **Translation**: Inline language translation experiences
 - **SF Symbols**: System icon integration
 - **JSON**: Data parsing and management
 - **Navigation**: Complex navigation patterns
